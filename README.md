@@ -1,4 +1,4 @@
-# SecurePay — Confidential Payroll on Fhenix CoFHE
+# SecurePay V2 — Confidential Payroll on Fhenix CoFHE
 
 SecurePay is a fully on-chain confidential payroll system built on **Arbitrum Sepolia** using **Fhenix CoFHE** (Confidential FHE). Employers wrap USDC into a privacy-preserving encrypted vault and execute single or batch salary payments to employees — all encrypted using Fully Homomorphic Encryption. Employee balances and salary amounts are never exposed on-chain.
 
